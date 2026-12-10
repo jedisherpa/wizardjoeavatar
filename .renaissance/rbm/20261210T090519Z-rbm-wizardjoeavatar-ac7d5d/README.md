@@ -10,8 +10,14 @@ Ledger (create-only pages, sealed manifest when present):
 
 `roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/`
 
-Start with `08b-story.md`, then `12-aim.md`, `08-canon.md`, and `09-run-report.md` after the report is added.
+Start with `08b-story.md`, then `12-aim.md`, `08-canon.md`, and `09-run-report.md`.
 
-Visual Studio cards: `studio-cards.json` in this directory, written with the final handoff.
+Sealed manifest: `manifest.json` in the ledger directory (26 hashed pages; structural hashes only).
+
+Zip of that sealed directory: `ledger-20261210T090905936417Z-wizardjoeavatar-9cef3386.zip`
+
+Draft pull request: https://github.com/jedisherpa/wizardjoeavatar/pull/2
+
+Visual Studio cards: `studio-cards.json` in this directory.
 
 Humans attest. This ledger does not ratify WizardJoeAvatar completion.

@@ -1,0 +1,219 @@
+{
+  "runId": "20261210T090519Z-rbm-wizardjoeavatar-ac7d5d",
+  "stage": "rbm",
+  "repo": "jedisherpa/wizardjoeavatar",
+  "skillVersion": "1.1.0",
+  "title": "A live square-cell wizard, unfinished on its own checklist",
+  "subtitle": "Sanctum reading of wizardjoeavatar at the Kingfisher excitement-beak commit, without running the show.",
+  "aimQuote": "This repository is for running a server-owned square-cell character on a fixed white stage, and streaming that character's movement, expression, and speech as generated cells rather than as a played-back picture.",
+  "recommendation": "A person should name the living production paper and the living completion bar, then run python3 -m unittest discover -s tests on commit 65b5988e96801cc21e9ca2ae814f7b28f7947d2e.",
+  "strongestObjection": "The README calls Python the production server while the pose-library README calls Rust production, and this run never executed the tests on the bound commit.",
+  "generatedAt": "2026-12-10T09:14:04Z",
+  "cards": [
+    {
+      "id": "rbm-card-1",
+      "section": "overview",
+      "color": "green",
+      "badge": "AIM",
+      "title": "The job is a live square-cell character",
+      "summary": "The root papers ask for a server-owned wizard drawn as cells on a fixed white stage. A played-back movie or flattened picture is outside that contract.",
+      "bullets": [
+        "CODEX_GOAL.md requires a procedural ASCILINE character and rejects prerecorded video and flattened sprites.",
+        "AGENTS.md keeps docs/37-completion-gate.md as the completion rule."
+      ],
+      "evidence": [
+        "CODEX_GOAL.md",
+        "AGENTS.md",
+        "docs/37-completion-gate.md"
+      ]
+    },
+    {
+      "id": "rbm-card-2",
+      "section": "findings",
+      "color": "green",
+      "badge": "BUILT",
+      "title": "The Python show is present in the tree",
+      "summary": "The checkout contains the Wizard Joe package, a procedural frame source, semantic movement routes, and a websocket that defaults to adaptive cells.",
+      "bullets": [
+        "Inventory counted 318 Python files and 71 Rust files.",
+        "wizard-joe-v1 uses renderer asciline_square_cells.",
+        "The websocket route is /ws/avatar/wizard."
+      ],
+      "evidence": [
+        "wizard_avatar/server.py",
+        "wizard_avatar/frame_source.py",
+        "wizard_avatar/definitions/wizard_joe_character_package.json",
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/02-inventory.md"
+      ]
+    },
+    {
+      "id": "rbm-card-3",
+      "section": "findings",
+      "color": "green",
+      "badge": "STORY",
+      "title": "A child can see squares, then a window, then practice pictures",
+      "summary": "The sanctum story tells the purpose first, then what this reading found, then the human step that is still open. Nobody watched a child use it.",
+      "bullets": [
+        "The story says the newest save adds practice pictures of a bird and does not turn the show on.",
+        "The combined when-done letter stays on this same Python service."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/08b-story.md",
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/14-when-done.md"
+      ]
+    },
+    {
+      "id": "rbm-card-4",
+      "section": "findings",
+      "color": "red",
+      "badge": "GATE",
+      "title": "The written checklist is still open",
+      "summary": "Early receipts say the numbered completion gate is not satisfied. Later audits on other commits describe a strong Python runtime and still refuse production promotion.",
+      "bullets": [
+        "FINAL_VERIFICATION.md calls itself a first pass, not gate approval.",
+        "The 2026-07-18 production verification says strong partial acceptance, not production promotion.",
+        "The companion readiness page withholds public distribution."
+      ],
+      "evidence": [
+        "evidence/wizard/FINAL_VERIFICATION.md",
+        "docs/wizard/COMPLIANCE_GAP_AUDIT.md",
+        "docs/character-director/PRODUCTION_VERIFICATION.md",
+        "docs/companion/PRODUCTION_READINESS.md"
+      ]
+    },
+    {
+      "id": "rbm-card-5",
+      "section": "risks",
+      "color": "red",
+      "badge": "SPLIT",
+      "title": "Two papers name two production servers",
+      "summary": "The README says the Python service on port 8765 is production and Rust is historical. The pose-library README says the Rust ASCILINE server is the production path.",
+      "bullets": [
+        "The foreground runner defaults to port 8000.",
+        "A research note says docs 30 and 37 forbid wings. Those current files require rainbow wings."
+      ],
+      "evidence": [
+        "README.md",
+        "docs/pose-library-expansion/README.md",
+        "tools/run_wizard_avatar_server.py",
+        "docs/30-visual-tests.md",
+        "docs/cartoon-animation-program/research/04-project-delivery.md"
+      ]
+    },
+    {
+      "id": "rbm-card-6",
+      "section": "risks",
+      "color": "red",
+      "badge": "TIP",
+      "title": "The newest save is a bird practice pair",
+      "summary": "HEAD only locks Kingfisher excitement beak-pair assets and the pairwise protocol. That protocol keeps runtime admission false.",
+      "bullets": [
+        "git show of HEAD lists Kingfisher assets and one protocol document.",
+        "A search of wizard_avatar Python and definition JSON found no kingfisher string."
+      ],
+      "evidence": [
+        "docs/character-director/KINGFISHER_PAIRWISE_REVIEW_PROTOCOL_V1_2026-07-31.md",
+        "assets/reference/characters/kingfisher/legacy-pairs-v1/pair-review-ledger.json"
+      ]
+    },
+    {
+      "id": "rbm-card-7",
+      "section": "choices",
+      "color": "amber",
+      "badge": "CHOOSE",
+      "title": "Four choices are waiting on a person",
+      "summary": "The handoff leaves the production server, the completion bar, Kingfisher's scope, and who will run tests as human decisions. This agent does not attest them.",
+      "bullets": [
+        "Choose README Python or pose-library Rust as the living production paper.",
+        "Say whether docs/37 is still the acceptance bar beside the later promotion blockers.",
+        "Say whether unadmitted Kingfisher pairs count toward done."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/15-handoff.md"
+      ]
+    },
+    {
+      "id": "rbm-card-8",
+      "section": "choices",
+      "color": "amber",
+      "badge": "ATTEST",
+      "title": "Green counts from older saves do not sign this one",
+      "summary": "July audits report large passing suites on other commits. This reading did not rerun them, so today's behavior stays untested.",
+      "bullets": [
+        "The 2026-07-13 complete-runtime rating names other commits.",
+        "The 2026-07-25 audit says it is not a production-completion declaration."
+      ],
+      "evidence": [
+        "docs/cartoon-animation-program/CURRENT_STATE_AUDIT.md",
+        "docs/character-director/CURRENT_STATE_AUDIT_2026-07-25.md"
+      ]
+    },
+    {
+      "id": "rbm-card-9",
+      "section": "plan",
+      "color": "blue",
+      "badge": "NEXT",
+      "title": "Name the bar, then run the tests",
+      "summary": "The smallest next move is a human choice of the living papers, followed by the repository unittest discovery on the bound commit.",
+      "bullets": [
+        "Bound commit is 65b5988e96801cc21e9ca2ae814f7b28f7947d2e.",
+        "The when-done letter proposes finishing this Python service and its written gates."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/12-aim.md",
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/14-when-done.md"
+      ]
+    },
+    {
+      "id": "rbm-card-10",
+      "section": "plan",
+      "color": "blue",
+      "badge": "DONE",
+      "title": "Done means the same room, finished",
+      "summary": "The finished picture is the existing server, browser, and optional companion meeting the written gates. New characters enter only when a protocol admits them.",
+      "bullets": [
+        "Separate architect, operator, historian, and child-advocate letters were not independently written.",
+        "The child sentence asks for a live drawing, a finished checklist, and a person's yes."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/14-when-done.md",
+        "docs/37-completion-gate.md"
+      ]
+    },
+    {
+      "id": "rbm-card-11",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "GATES",
+      "title": "Sanctum gates passed; the show was not started",
+      "summary": "G0 through G8 passed as research steps. Full council, extra letters, language experts, tests, and the browser were not run. The draft pull request is the publication.",
+      "bullets": [
+        "Draft PR: https://github.com/jedisherpa/wizardjoeavatar/pull/2",
+        "Ledger verify returned verified true after the seal.",
+        "The manifest is a structural hash, not a human signature."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/09-run-report.md",
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/manifest.json",
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/10-publish.md"
+      ]
+    },
+    {
+      "id": "rbm-card-12",
+      "section": "handoff",
+      "color": "violet",
+      "badge": "CATCH",
+      "title": "The file hash covered the whole checkout, with stated skips",
+      "summary": "Inventory hashed 16844 files after the byte limits were raised, and it skipped lockfiles, git metadata, and one generated Kingfisher directory.",
+      "bullets": [
+        "Fingerprint eb1af2a16ba772275b8f059bdd071883dc8735cb9f76d978995fd82ee8bd4d26 is not the git commit.",
+        "Most numbered specification bodies were not read in full.",
+        "The sealed zip sits beside the ledger directory."
+      ],
+      "evidence": [
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/roman-bridge-runs/20261210T090905936417Z-wizardjoeavatar-9cef3386/02-inventory.md",
+        ".renaissance/rbm/20261210T090519Z-rbm-wizardjoeavatar-ac7d5d/ledger-20261210T090905936417Z-wizardjoeavatar-9cef3386.zip"
+      ]
+    }
+  ]
+}
